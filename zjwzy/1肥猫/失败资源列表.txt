@@ -1,0 +1,4 @@
+https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt
+http://127.0.0.1:9978/file/fatcat/kk.txt
+http://api/drpy2.min.js
+http://js/兔小贝.js
