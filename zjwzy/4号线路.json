@@ -1,39 +1,39 @@
 {
   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
-  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+  "壁纸": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
-  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-  "sites": [
+  "弹幕": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
+  "网站": [
     {
       "key": "豆瓣",
-      "name": "豆瓣 • 首页",
-      "type": 3,
+      "名称": "豆瓣 • 首页",
+      "类型": 3,
       "api": "csp_Douban",
-      "searchable": 0
+      "可搜索的": 0
     },
     {
       "key": "配置中心",
-      "name": "配置 • 中心",
-      "type": 3,
+      "名称": "配置 • 中心",
+      "类型": 3,
       "api": "csp_Config",
-      "searchable": 0,
-      "changeable": 0,
+      "可搜索的": 0,
+      "可更改": 0,
       "indexs": 0,
       "style": {
-        "type": "rect",
-        "ratio": 1.618
+        "类型": "矩形",
+        "比例": 1.618
       }
     },
     {
       "key": "本地",
-      "name": "本地 • 视频",
-      "type": 3,
+      "名称": "本地 • 视频",
+      "类型": 3,
       "api": "csp_LocalFile"
     },
     {
       "key": "热播影视",
-      "name": "热播 • APP",
-      "type": 3,
+      "名称": "热播 • APP",
+      "类型": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
       "quickSearch": 1,
@@ -50,7 +50,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "./json/ky4kbgq7b273.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/ky4kbgq7b273.json"
     },
     {
       "key": "一起影视",
@@ -1142,7 +1142,7 @@
       "key": "世界听书",
       "name": "世界 • 听书",
       "type": 3,
-      "api": "./py/世界听书.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/%E4%B8%96%E7%95%8C%E5%90%AC%E4%B9%A6.py",
       "style": {
         "type": "list"
       }
@@ -1304,7 +1304,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "./json/SEJY.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/SEJY.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -1321,7 +1321,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "./json/XXKT.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/XXKT.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -1338,7 +1338,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "./json/CZKT.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/CZKT.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -1355,7 +1355,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "./json/GZKT.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/jidu88/zhuijuwo/refs/heads/main/zjwzy/4%E6%BD%87%E6%B4%922/lib/GZKT.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
