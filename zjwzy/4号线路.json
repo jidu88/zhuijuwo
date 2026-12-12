@@ -1,38 +1,38 @@
 ﻿{
-  "spider": "https://tvbox.catvod.com/catvod.jar;md5;392df5f6a1c925c9f765c7e4b6f3eda4",
-  "wallpaper": "https://imgs.catvod.com",
+  "蜘蛛": "https://tvbox.catvod.com/catvod.jar;md5;392df5f6a1c925c9f765c7e4b6f3eda4",
+  "壁纸": "https://imgs.catvod.com",
   "logo": "https://tvbox.catvod.com/logo.png",
-  "sites": [
+  "站点": [
     {
       "key": "豆瓣",
-      "name": "关注公众号【追剧窝】可加入粉丝群，在此祝你新年快乐！",
-      "type": 3,
+      "名称": "关注公众号【追剧窝】可加入粉丝群，在此祝你新年快乐！",
+      "类型": 3,
       "api": "csp_Douban",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "可搜索的": 1,
+      "快速搜索": 1,
+      "可筛选": 1
     },
     {
       "key": "360影视",
       "name": "360影视",
-      "type": 3,
+      "类型": 3,
       "api": "csp_SP360",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "可搜索的": 1,
+      "快速搜索": 1,
+      "可筛选": 1
     },
     {
       "key": "爱奇艺",
-      "name": "爱奇艺",
-      "type": 3,
+      "名称": "爱奇艺",
+      "类型": 3,
       "playerType": "2",
       "api": "https://tvbox.catvod.com/js/drpy2.min.js",
       "ext": "https://tvbox.catvod.com/js/aqy.js"
     },
     {
       "key": "优酷",
-      "name": "优酷",
-      "type": 3,
+      "名称": "优酷",
+      "类型": 3,
       "playerType": "2",
       "api": "https://tvbox.catvod.com/js/drpy2.min.js",
       "ext": "https://tvbox.catvod.com/js/yk.js"
