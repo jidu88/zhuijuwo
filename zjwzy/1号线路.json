@@ -43,6 +43,12 @@
       "ext": "game"
     },
     {
+      "key": "红果",
+      "name": "红果",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py"
+    },
+    {
       "key": "潮流",
       "name": "🏜┃潮流┃APP",
       "type": 3,
