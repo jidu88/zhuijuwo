@@ -43,11 +43,23 @@
       "ext": "game"
     },
     {
-      "key": "红果",
-      "name": "⭕┃红果 ┃APP",
+      "key": "红果6",
+      "name": "⭕┃红果6┃APP",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/refs/heads/main/py/红果短剧sky.py"
+    },
+    {
+      "key": "红果5",
+      "name": "⭕┃红果5┃APP",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/main/py/红果.py"
+    },
+    {
+      "key": "红果1",
+      "name": "⭕┃红果1┃APP",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py"
-    },
+    },  
     {
       "key": "红果2",
       "name": "⭕┃红果2 ┃APP",
@@ -65,18 +77,6 @@
       "name": "⭕┃红果4 ┃APP",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/refs/heads/main/TVBOX/PY/PYhudie/红果.py"
-    },
-    {
-      "key": "红果5",
-      "name": "⭕┃红果5 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/main/py/红果.py"
-    },
-    {
-      "key": "红果6",
-      "name": "⭕┃红果6 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/refs/heads/main/py/红果短剧sky.py"
     },
     {
       "key": "红果7",
