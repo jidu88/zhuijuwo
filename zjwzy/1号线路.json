@@ -42,30 +42,7 @@
       "changeable": 0,
       "ext": "game"
     },
-    {
-      "key": "红果",
-      "name": "⭕┃红果 ┃APP",
-      "type": 3,
-      "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py"
-    },
-    {
-      "key": "红果2",
-      "name": "⭕┃红果 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/jidu88/zhuijuwo/blob/main/zjwzy/3%E5%93%88%E5%9F%BA%E7%B1%B3/lib/%E7%BA%A2%E6%9E%9C.py"
-    },
-    {
-      "key": "红果3",
-      "name": "⭕┃红果 ┃APP",
-      "type": 3,
-      "api": "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/XB/红果.py"
-    },
-    {
-      "key": "红果4",
-      "name": "⭕┃红果 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/refs/heads/main/TVBOX/PY/PYhudie/%E7%BA%A2%E6%9E%9C.py"
-    },
+
     {
       "key": "红果5",
       "name": "⭕┃红果 ┃APP",
