@@ -25,7 +25,11 @@
       "name": "6号线路" 
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Harrywang0117/IPTV/578e0fa27eb124f022604ca400e89174da445bac/tvbox/%E6%B5%B7%E9%87%8Fpy%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/box.json",
+      "name": "8号线路" 
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Harrywang0117/IPTV/578e0fa27eb124f022604ca400e89174da445bac/tvbox/海量py聚合接口.json",
       "name": "7号智能更新"
     }
   ]
