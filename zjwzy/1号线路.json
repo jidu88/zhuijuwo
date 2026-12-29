@@ -44,94 +44,28 @@
     },
     {
       "key": "红果6",
-      "name": "⭕┃红果6┃APP",
+      "name": "⭕┃红果1┃APP",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/refs/heads/main/py/红果短剧sky.py"
     },
-    {
-      "key": "红果06",
-      "name": "⭕┃红果06┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py"
-    },
-    {
+        {
       "key": "红果5",
-      "name": "⭕┃红果5┃APP",
+      "name": "⭕┃红果2┃APP",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/main/py/红果.py"
     },
     {
+      "key": "红果06",
+      "name": "⭕┃红果3┃APP",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py"
+    },
+    {
       "key": "红果1",
-      "name": "⭕┃红果1┃APP",
+      "name": "⭕┃红果4┃APP",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py"
     },  
-    {
-      "key": "红果2",
-      "name": "⭕┃红果2 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/jidu88/zhuijuwo/blob/main/zjwzy/3%E5%93%88%E5%9F%BA%E7%B1%B3/lib/%E7%BA%A2%E6%9E%9C.py"
-    },
-    {
-      "key": "红果3",
-      "name": "⭕┃红果3 ┃APP",
-      "type": 3,
-      "api": "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/XB/红果.py"
-    },
-    {
-      "key": "红果4",
-      "name": "⭕┃红果4 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/refs/heads/main/TVBOX/PY/PYhudie/红果.py"
-    },
-    {
-      "key": "红果7",
-      "name": "⭕┃红果7 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/app/红果.py"
-    },
-    {
-      "key": "红果8",
-      "name": "⭕┃红果8 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/jie20091116/cat/refs/heads/main/TVBOX/PY/PYhudie/红果.py"
-    },
-    {
-      "key": "红果9",
-      "name": "⭕┃红果9 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/hongguo.py"
-    },
-    {
-      "key": "红果10",
-      "name": "⭕┃红果10 ┃APP",
-      "type": 3,
-      "api": "https://github.com/zhangbaio/hongguo/blob/2a72690c9954394c9c99b6f6649e8dd5cb5b3884/hongguo.py"
-    },
-    {
-      "key": "红果11",
-      "name": "⭕┃红果11 ┃APP",
-      "type": 3,
-      "api": "https://clun.top/py/hongguo.py"
-    },
-    {
-      "key": "红果12",
-      "name": "⭕┃红果12 ┃APP",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/tian881020/tvbox-config@main/py/hongguo.py"
-    },
-    {
-      "key": "红果13",
-      "name": "⭕┃红果13 ┃APP",
-      "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/cxelva/xpg@main/py/hongguo.py"
-    },
-    {
-      "key": "红果14",
-      "name": "⭕┃红果14 ┃APP",
-      "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py"
-    },
     {
       "key": "潮流",
       "name": "🏜┃潮流┃APP",
@@ -315,6 +249,15 @@
       }
     },
     {
+      "key": "动漫",
+      "name": "🍠┃漫国┃动漫",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "csp_Dm84",
       "name": "🤣┃动漫┃巴士",
       "type": 3,
@@ -335,69 +278,6 @@
       "type": 3,
       "api": "csp_AppGet",
       "ext": "https://app.omofun1.top|66dc309cbeeca454"
-    },
-    {
-      "key": "番社动漫",
-      "name": "番社 • 动漫",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "ext": {
-        "请求头": "User-Agent$MOBILE_UA",
-        "编码": "UTF-8",
-        "主页url": "https://dora.xiaoxinbk.com/",
-        "数组": "class=\"card-img-bili\"&&</a>",
-        "标题": "alt=\"&&\"",
-        "图片": "data-url=\"&&\"",
-        "链接": "href=\"&&\"",
-        "线路标题": "mt-0\">&&</h3>",
-        "播放数组": "class=\"card-body button-list\"&&</div>",
-        "播放列表": "<a&&a>",
-        "播放链接": "href=\"&&\"",
-        "播放标题": ">&&</",
-        "分类url": "https://www.dora-video.cn/search/sy/?niandai={year}&cat={class}&tag={cateId}&gaojijiansuo=1&zhuangtai={by}",
-        "分类": "全部$0#动画$20#剧场版$21#MV$22#预告片$23#直播$27#同人$25#民间$26#目录$28#中篇$30",
-        "剧情": "哆啦A梦新番$1#新哆啦A梦 台湾配音$2#哆啦A梦剧场版$3#最新预告片$6#剧场版集合$7#哆啦A梦MV$4#哆啦A梦七小子集合$11#生日特别篇$19#哆啦A梦生日特别篇$12#哆啦美生日特别篇$14#大雄生日特别篇$13#静香生日特别篇$15#胖虎生日特别篇$16#小夫生日特别篇$17#24小时直播$24#哆啦A梦中篇附映$29#哆啦A梦大山版 - 哆啦a梦1979版国语旧版 - 旧版$31#哆啦A梦大山修复&补档区$32#藤子·F·不二雄【其它动画】$33",
-        "排序": "全部$0#完结$2#连载$1#待定$-1"
-      },
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "赏月动漫",
-      "name": "赏月 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeTsukimi"
-    },
-    {
-      "key": "稀饭动漫",
-      "name": "稀饭 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeXifan"
-    },
-    {
-      "key": "巴士动漫",
-      "name": "巴士 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeBashi"
-    },
-    {
-      "key": "吉里动漫",
-      "name": "吉里 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeGiri"
-    },
-    {
-      "key": "花子动漫",
-      "name": "花子 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeHuazi"
-    },
-    {
-      "key": "漫国动漫",
-      "name": "漫国 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeGHG"
     },
     {
       "key": "csp_FirstAid",
@@ -484,6 +364,17 @@
       "type": 3,
       "api": "csp_PanSearch",
       "ext": "http://127.0.0.1:9978/file/fatcat/token.txt"
+    },
+    {
+      "key": "央视PY",
+      "name": "丨央视丨",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     },
     {
       "key": "儿童",
