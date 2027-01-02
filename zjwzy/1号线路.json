@@ -52,13 +52,13 @@
       "key": "红果2",
       "name": "⭕┃红果2┃APP",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sky6698/sky/main/py/红果.py"
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/sky6698/sky/main/py/红果.py"
     },
     {
       "key": "红果3",
       "name": "⭕┃红果3┃APP",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py"
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py"
     },
     {
       "key": "红果4",
